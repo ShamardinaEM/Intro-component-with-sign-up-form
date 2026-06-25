@@ -1,0 +1,125 @@
+.block {
+    margin: auto;
+    display: grid;
+    grid-template: 1fr / repeat(2, 1fr);
+    align-items: center;
+    width: min(100% - 2em, 110ch);
+}
+.block__left {
+    padding: 1em;
+    color: white;
+    display: flex;
+    gap: 1em;
+    flex-direction: column;
+}
+.block__left h1 {
+    font-size: 48px;
+}
+.block__right {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+.block__right--offer,
+.block__right--form {
+    box-shadow: 0px 8px 1px 0px hsl(249deg 7% 19% / 24%);
+    border-radius: 10px;
+}
+.block__right--form {
+    display: flex;
+    flex-direction: column;
+    padding: 2em;
+    background-color: #fff;
+    gap: 1em;
+}
+.block__right--form form {
+    gap: 1em;
+    display: flex;
+    flex-direction: column;
+}
+.block__right--input-div {
+    position: relative;
+}
+.block__right--input-div input {
+    width: 100%;
+    padding: 1em;
+    border: 1px solid hsl(246, 25%, 77%);
+    border-radius: 5px;
+    font-weight: 500;
+    color: hsl(249, 10%, 26%);
+}
+.block__right--input-div input:focus {
+    outline: 1px solid hsl(249, 10%, 26%);
+}
+.block__right--error-icon {
+    position: absolute;
+    top: 12px;
+    right: 10px;
+}
+.submit-btn {
+    padding: 1em;
+    border-radius: 5px;
+    border: none;
+    text-transform: uppercase;
+    font-weight: 600;
+    background-color: hsl(154, 59%, 51%);
+    color: white;
+    font-size: 16px;
+    box-shadow: inset 0px -3px 0px 1px hsl(249deg 10% 26% / 22%);
+    transition: 0.3s all;
+    cursor: pointer;
+}
+.submit-btn:hover {
+    background-color: hsl(154, 77%, 56%);
+}
+.block__right--offer {
+    width: 100%;
+    padding: 1em;
+    color: white;
+    font-weight: 300;
+    background-color: hsl(248, 32%, 49%);
+    text-align: center;
+    font-size: 16px;
+}
+.block__right--offer span {
+    font-weight: 500;
+}
+.attribution {
+    color: #fff;
+    font-size: 0.6875rem;
+    text-align: center;
+}
+.attribution a {
+    font-weight: 600;
+    color: hsl(228, 45%, 44%);
+}
+.block__right--text {
+    font-size: 12px;
+    color: hsl(246, 25%, 77%);
+    text-align: center;
+}
+.block__right--text a {
+    color: hsl(0, 100%, 74%);
+    font-weight: 700;
+    text-decoration: none;
+}
+.block__right--error-text {
+    margin-top: 5px;
+    font-family: Poppins;
+    color: hsl(0, 100%, 74%);
+    text-align: right;
+    font-size: 12px;
+    font-style: italic;
+}
+.error-input,
+.error-input:focus {
+    outline: 2px solid hsl(0, 100%, 74%);
+}
+@media (max-width: 500px) {
+    .block {
+        grid-template: 0.9fr 1.1fr / 1fr;
+    }
+    .block__left {
+        text-align: center;
+    }
+}
